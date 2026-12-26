@@ -1,0 +1,14 @@
+[theme]
+base = "light"
+primaryColor = "#0F766E"
+backgroundColor = "#F2F8F6"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1E3A38"
+font = "Poppins:https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+dataframeHeaderBackgroundColor = "#E3F1EE"
+dataframeBorderColor = "#D5E8E5"
+baseRadius = "0.75rem"
+
+[theme.sidebar]
+backgroundColor = "#102D31"
+textColor = "#FFFFFF"

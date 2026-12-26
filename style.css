@@ -1,0 +1,207 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* ----------------------------------
+   Global Theme
+---------------------------------- */
+
+:root {
+    --midnight: #102D32;
+    --primary: #1D6664;
+    --mint: #75B9A8;
+    --background: #F2F8F6;
+    --card: #FFFFFF;
+    --warning: #D9A441;
+    --text: #203B3A;
+    --muted: #66827D;
+    --border: #E2ECE8;
+}
+
+html, body, [class*="css"] {
+    font-family: 'Inter', 'Cairo', sans-serif;
+}
+
+.stApp {
+    background-color: var(--background);
+    color: var(--text);
+}
+
+/* ----------------------------------
+   Main Content
+---------------------------------- */
+
+.main .block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1500px;
+}
+
+/* ----------------------------------
+   Sidebar
+---------------------------------- */
+
+section[data-testid="stSidebar"] {
+    background-color: var(--midnight);
+    border-right: 1px solid #23464A;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #FFFFFF;
+}
+
+section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p {
+    color: #B8D1CB;
+}
+
+section[data-testid="stSidebar"] hr {
+    border-color: #315257;
+}
+
+/* Sidebar Radio Navigation */
+
+section[data-testid="stSidebar"] div[role="radiogroup"] {
+    gap: 10px;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label {
+    background-color: transparent;
+    border-radius: 10px;
+    padding: 10px 12px;
+    transition: 0.2s ease;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {
+    background-color: #23464A;
+}
+
+/* ----------------------------------
+   Headings
+---------------------------------- */
+
+h1, h2, h3 {
+    color: var(--midnight);
+    font-weight: 700;
+}
+
+/* ----------------------------------
+   Cards and Containers
+---------------------------------- */
+
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 12px;
+}
+
+/* ----------------------------------
+   Buttons
+---------------------------------- */
+
+.stButton > button {
+    background-color: var(--primary);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 9px;
+    padding: 0.55rem 1.2rem;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.stButton > button:hover {
+    background-color: var(--midnight);
+    color: #FFFFFF;
+    border: none;
+}
+
+.stButton > button:focus {
+    box-shadow: 0 0 0 2px var(--mint);
+}
+
+/* ----------------------------------
+   Input Fields
+---------------------------------- */
+
+.stTextInput input,
+.stNumberInput input,
+.stDateInput input,
+.stTextArea textarea {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    color: var(--text);
+}
+
+.stTextInput input:focus,
+.stNumberInput input:focus,
+.stDateInput input:focus,
+.stTextArea textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 1px var(--primary);
+}
+
+/* ----------------------------------
+   Data Tables
+---------------------------------- */
+
+[data-testid="stDataFrame"],
+[data-testid="stDataEditor"] {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* ----------------------------------
+   Metrics
+---------------------------------- */
+
+[data-testid="stMetric"] {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--muted);
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+/* ----------------------------------
+   Alerts
+---------------------------------- */
+
+div[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+div[data-testid="stAlert"][kind="warning"] {
+    border-left: 4px solid var(--warning);
+}
+
+/* ----------------------------------
+   File Uploader
+---------------------------------- */
+
+[data-testid="stFileUploader"] {
+    background-color: #FFFFFF;
+    border: 1px dashed var(--mint);
+    border-radius: 12px;
+    padding: 12px;
+}
+
+/* ----------------------------------
+   Dividers and Captions
+---------------------------------- */
+
+hr {
+    border-color: var(--border);
+}
+
+.stCaption {
+    color: var(--muted);
+}
